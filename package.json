@@ -32,6 +32,7 @@
     "vue-router": "^4.6.4"
   },
   "overrides": {
-    "serialize-javascript": "^6.0.2"
+    "serialize-javascript": "^6.0.2",
+    "vite": "^7.3.8"
   }
 }
